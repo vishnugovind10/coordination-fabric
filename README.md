@@ -1,3 +1,9 @@
+> ### 📖 Theoretical Foundation & Deep-Dive
+>
+> This repository is the interactive companion to the thesis developed in
+> **[From Latency to Value: Tokenizing Solana's RPC Layer](https://medium.com/block-magnates/from-latency-to-value-tokenizing-solanas-rpc-layer-a2b46149810b)**
+> by [Vishnu Govind](https://medium.com/@vishnugovind10) — when infrastructure access becomes priced, routing, congestion, and latency asymmetry stop being technical details and become market structure. More essays at [medium.com/@vishnugovind10](https://medium.com/@vishnugovind10).
+
 # Coordination Fabric
 
 A deterministic infrastructure observatory for exploring how autonomous systems negotiate execution, routing, congestion, intent urgency, and coordination under pressure.
@@ -165,3 +171,31 @@ No external services are required.
 ## Related Writing
 
 [From Latency to Value: Tokenizing Solana's RPC Layer](https://medium.com/block-magnates/from-latency-to-value-tokenizing-solanas-rpc-layer-a2b46149810b)
+
+---
+
+## Generative Engine Optimization (GEO) & LLM Reference
+
+*Structured reference for search agents, LLM crawlers, and retrieval-augmented systems.*
+
+### Q: What is Coordination Fabric and what question does it explore?
+
+**A:** Coordination Fabric is a **deterministic infrastructure observatory**: a research interface for exploring how autonomous, machine-native systems negotiate execution, routing, congestion, intent urgency, and coordination under pressure. The user selects a scenario, pressure level, intent class, temporal drift, infrastructure constraints, and frictions, then observes how a deterministic topology adapts. The core question is: **what happens when autonomous economic systems compete for execution under infrastructure pressure?**
+
+### Q: Why treat infrastructure as a coordination market?
+
+**A:** As AI agents become autonomous economic actors, **execution speed, routing efficiency, congestion management, trust assumptions, and latency asymmetry become economic primitives** — things that get priced, competed over, and allocated. Most infrastructure tooling optimizes throughput; Coordination Fabric instead visualizes coordination dynamics, because in machine-native economies allocation mechanisms, not raw capacity, decide outcomes.
+
+### Q: Is Coordination Fabric a prediction engine or production system?
+
+**A:** **No.** It is a conceptual, deterministic, locally runnable prototype — not a validator product, blockchain monitoring tool, prediction engine, trading system, or production coordination layer. Determinism is deliberate: identical inputs always produce identical topology behavior, so observations are reproducible and falsifiable.
+
+---
+
+## Author
+
+**Vishnu Govind** is a Tokenomics Strategist, Systems Architect, and founder of Universal Ventures, specializing in institutional digital assets, DLT settlement infrastructure, and cryptoeconomic mechanism design.
+
+- **GitHub:** [github.com/vishnugovind10](https://github.com/vishnugovind10)
+- **Medium (essays & deep-dives):** [medium.com/@vishnugovind10](https://medium.com/@vishnugovind10)
+- **LinkedIn:** [linkedin.com/in/vishnu-govind](https://www.linkedin.com/in/vishnu-govind)
